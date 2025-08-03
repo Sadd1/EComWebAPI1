@@ -1,0 +1,35 @@
+
+GET http://localhost:5082/api/categories?searchValue=amd2
+
+###
+
+GET http://localhost:5082/api/categories
+
+###
+
+
+POST http://localhost:5082/api/categories
+Content-Type: application/json
+
+{
+   "Name": "t",
+   "Description": "update some what  details"
+   
+
+}
+###
+
+PUT http://localhost:5082/api/categories/bceaa74c-fee1-425b-bcad-24f6bc5eb931
+content-Type: application/json
+
+
+{
+   "Name": "w",
+   "Description": "update some what  details"
+   
+}
+
+###
+
+DELETE http://localhost:5082/api/categories/4e2b1d80-ca8d-4de5-a9fc-09970d1344a5
+
